@@ -5,12 +5,37 @@
 
 * **android:** bump ionfilesystem-android to 2.0.0 ([#104](https://github.com/ionic-team/capacitor-filesystem/issues/104)) ([c61cb97](https://github.com/ionic-team/capacitor-filesystem/commit/c61cb971dd200d3694e74eb3021aef76067e9b7b))
 
+# [8.2.0-next.9](https://github.com/ionic-team/capacitor-filesystem/compare/v8.2.0-next.8...v8.2.0-next.9) (2026-11-09)
+
+# [8.2.0-next.8](https://github.com/ionic-team/capacitor-filesystem/compare/v8.2.0-next.7...v8.2.0-next.8) (2026-11-06)
+
+
+### Bug Fixes
+
+* native android publishing compatibility with Gradle 9 / AGP 9 ([#99](https://github.com/ionic-team/capacitor-filesystem/issues/99)) ([b5b85ec](https://github.com/ionic-team/capacitor-filesystem/commit/b5b85ec41556a94f926868aa37ed1539260f0552))
+
+# [8.2.0-next.7](https://github.com/ionic-team/capacitor-filesystem/compare/v8.2.0-next.6...v8.2.0-next.7) (2026-10-27)
+
+# [8.2.0-next.6](https://github.com/ionic-team/capacitor-filesystem/compare/v8.2.0-next.5...v8.2.0-next.6) (2026-10-23)
+
 ## [8.1.5](https://github.com/ionic-team/capacitor-filesystem/compare/v8.1.4...v8.1.5) (2026-10-15)
 
 
 ### Bug Fixes
 
 * **ios:** writeFile/stat in Directory.Temporary failing with OS-PLUG-FILE-0006 ([#94](https://github.com/ionic-team/capacitor-filesystem/issues/94)) ([71aaad1](https://github.com/ionic-team/capacitor-filesystem/commit/71aaad1e2b8353b2565e015a97c86b20fbb67c25)), closes [#90](https://github.com/ionic-team/capacitor-filesystem/issues/90)
+
+# [8.2.0-next.5](https://github.com/ionic-team/capacitor-filesystem/compare/v8.2.0-next.4...v8.2.0-next.5) (2026-10-07)
+
+# [8.2.0-next.4](https://github.com/ionic-team/capacitor-filesystem/compare/v8.2.0-next.3...v8.2.0-next.4) (2026-10-02)
+
+
+### Bug Fixes
+
+* **android:** only apply kotlin-android plugin if not already applied ([#83](https://github.com/ionic-team/capacitor-filesystem/issues/83)) ([3de47a3](https://github.com/ionic-team/capacitor-filesystem/commit/3de47a3e606e48c2e849bab5287f6965992b8e42))
+* contain Directory-scoped paths to their target directory ([#91](https://github.com/ionic-team/capacitor-filesystem/issues/91)) ([40394b7](https://github.com/ionic-team/capacitor-filesystem/commit/40394b7ba1af45d2abcb048254743b917ede3f0f))
+* **ios:** raw file paths without a scheme couldn't be accessed ([#84](https://github.com/ionic-team/capacitor-filesystem/issues/84)) ([74495f5](https://github.com/ionic-team/capacitor-filesystem/commit/74495f5177e8f3f2aa477058708af69dea0c0a09))
+* **ios:** update native lib to latest version ([#93](https://github.com/ionic-team/capacitor-filesystem/issues/93)) ([cb9f6ff](https://github.com/ionic-team/capacitor-filesystem/commit/cb9f6ff16533d81abf23f0a575379fb5bfea9785))
 
 ## [8.1.4](https://github.com/ionic-team/capacitor-filesystem/compare/v8.1.3...v8.1.4) (2026-10-02)
 
@@ -21,12 +46,36 @@
 * **ios:** raw file paths without a scheme couldn't be accessed ([#84](https://github.com/ionic-team/capacitor-filesystem/issues/84)) ([74495f5](https://github.com/ionic-team/capacitor-filesystem/commit/74495f5177e8f3f2aa477058708af69dea0c0a09))
 * **ios:** update native lib to latest version ([#93](https://github.com/ionic-team/capacitor-filesystem/issues/93)) ([cb9f6ff](https://github.com/ionic-team/capacitor-filesystem/commit/cb9f6ff16533d81abf23f0a575379fb5bfea9785))
 
+
+# [8.2.0-next.3](https://github.com/ionic-team/capacitor-filesystem/compare/v8.2.0-next.2...v8.2.0-next.3) (2026-09-22)
+
 ## [8.1.3](https://github.com/ionic-team/capacitor-filesystem/compare/v8.1.2...v8.1.3) (2026-08-19)
 
 
 ### Bug Fixes
 
 * **android:** only apply kotlin-android plugin if not already applied ([#83](https://github.com/ionic-team/capacitor-filesystem/issues/83)) ([3de47a3](https://github.com/ionic-team/capacitor-filesystem/commit/3de47a3e606e48c2e849bab5287f6965992b8e42))
+
+# [8.2.0-next.2](https://github.com/ionic-team/capacitor-filesystem/compare/v8.2.0-next.1...v8.2.0-next.2) (2026-07-23)
+
+
+### chore
+
+* update capacitor core to alpha 6 ([36668cf](https://github.com/ionic-team/capacitor-filesystem/commit/36668cfd271dbea87d9705624d98102bb8c2168b))
+
+
+### BREAKING CHANGES
+
+* The real breaking change was eecd1f64daa9e3d5b25c89b4d2a602682e2bcbd5 but it was not picked up in the commit message
+
+# [8.2.0-next.1](https://github.com/ionic-team/capacitor-filesystem/compare/v8.1.3-next.1...v8.2.0-next.1) (2026-07-23)
+
+
+### Features
+
+* Align plugin baselines with core ([#81](https://github.com/ionic-team/capacitor-filesystem/issues/81)) ([eecd1f6](https://github.com/ionic-team/capacitor-filesystem/commit/eecd1f64daa9e3d5b25c89b4d2a602682e2bcbd5))
+
+## [8.1.3-next.1](https://github.com/ionic-team/capacitor-filesystem/compare/v8.1.2...v8.1.3-next.1) (2026-07-23)
 
 ## [8.1.2](https://github.com/ionic-team/capacitor-filesystem/compare/v8.1.1...v8.1.2) (2026-02-13)
 
