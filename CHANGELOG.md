@@ -9,7 +9,15 @@
 
 ### Features
 
+* Align plugin baselines with core ([#81](https://github.com/ionic-team/capacitor-filesystem/issues/81)) ([eecd1f6](https://github.com/ionic-team/capacitor-filesystem/commit/eecd1f64daa9e3d5b25c89b4d2a602682e2bcbd5))
 * support Capacitor 9 ([72b0689](https://github.com/ionic-team/capacitor-filesystem/commit/72b0689a774eb3f7937466e48e7da7da5f4cb2ec))
+* Upgrade AGP to 9.4.1 and Gradle to 9.8.2 ([#98](https://github.com/ionic-team/capacitor-filesystem/issues/98)) ([7ed163f](https://github.com/ionic-team/capacitor-filesystem/commit/7ed163f842a3365acefc5a23a05ec0ae56ffe42f))
+
+
+### Bug Fixes
+
+* **android:** avoid implicit parent project property lookup deprecated in Gradle 9 ([#103](https://github.com/ionic-team/capacitor-filesystem/issues/103)) ([9845180](https://github.com/ionic-team/capacitor-filesystem/commit/98451803b220f04b2c88d27aa43baed3920ac0a2))
+* native android publishing compatibility with Gradle 9 / AGP 9 ([#99](https://github.com/ionic-team/capacitor-filesystem/issues/99)) ([b5b85ec](https://github.com/ionic-team/capacitor-filesystem/commit/b5b85ec41556a94f926868aa37ed1539260f0552))
 
 ## [8.1.6](https://github.com/ionic-team/capacitor-filesystem/compare/v8.1.5...v8.1.6) (2026-11-27)
 
