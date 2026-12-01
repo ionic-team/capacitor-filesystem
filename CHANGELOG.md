@@ -1,3 +1,24 @@
+# Changelog
+
+## [9.0.0](https://github.com/ionic-team/capacitor-filesystem/compare/v8.1.6...v9.0.0) (2026-11-30)
+
+
+### ⚠ BREAKING CHANGES
+
+* requires Capacitor 9 (@capacitor/core >=9.0.0)
+
+### Features
+
+* Align plugin baselines with core ([#81](https://github.com/ionic-team/capacitor-filesystem/issues/81)) ([eecd1f6](https://github.com/ionic-team/capacitor-filesystem/commit/eecd1f64daa9e3d5b25c89b4d2a602682e2bcbd5))
+* support Capacitor 9 ([72b0689](https://github.com/ionic-team/capacitor-filesystem/commit/72b0689a774eb3f7937466e48e7da7da5f4cb2ec))
+* Upgrade AGP to 9.4.1 and Gradle to 9.8.2 ([#98](https://github.com/ionic-team/capacitor-filesystem/issues/98)) ([7ed163f](https://github.com/ionic-team/capacitor-filesystem/commit/7ed163f842a3365acefc5a23a05ec0ae56ffe42f))
+
+
+### Bug Fixes
+
+* **android:** avoid implicit parent project property lookup deprecated in Gradle 9 ([#103](https://github.com/ionic-team/capacitor-filesystem/issues/103)) ([9845180](https://github.com/ionic-team/capacitor-filesystem/commit/98451803b220f04b2c88d27aa43baed3920ac0a2))
+* native android publishing compatibility with Gradle 9 / AGP 9 ([#99](https://github.com/ionic-team/capacitor-filesystem/issues/99)) ([b5b85ec](https://github.com/ionic-team/capacitor-filesystem/commit/b5b85ec41556a94f926868aa37ed1539260f0552))
+
 ## [8.1.6](https://github.com/ionic-team/capacitor-filesystem/compare/v8.1.5...v8.1.6) (2026-11-27)
 
 
@@ -17,45 +38,6 @@
 # [8.2.0-next.7](https://github.com/ionic-team/capacitor-filesystem/compare/v8.2.0-next.6...v8.2.0-next.7) (2026-10-27)
 
 # [8.2.0-next.6](https://github.com/ionic-team/capacitor-filesystem/compare/v8.2.0-next.5...v8.2.0-next.6) (2026-10-23)
-
-## [9.0.0](https://github.com/ionic-team/capacitor-filesystem/compare/v9.0.0-beta.0...v9.0.0) (2026-11-30)
-
-
-### ⚠ BREAKING CHANGES
-
-* requires Capacitor 9 (@capacitor/core >=9.0.0)
-* Capacitor major version update requires major version update on the plugin.
-
-### Features
-
-* adds bridge definition + iOS implementation ([#1](https://github.com/ionic-team/capacitor-filesystem/issues/1)) ([942376e](https://github.com/ionic-team/capacitor-filesystem/commit/942376ebcb362f277f7e18be31e0f48c390b1d2f))
-* Allow reading parts of a file with `offset` and `length` ([#61](https://github.com/ionic-team/capacitor-filesystem/issues/61)) ([a765a78](https://github.com/ionic-team/capacitor-filesystem/commit/a765a78351864c9c05a21402cebe2ba7da5699a1))
-* **android:** Implement capacitor bridge ([cce9f96](https://github.com/ionic-team/capacitor-filesystem/commit/cce9f9620d1bd30713d081a0838245fde59a82c8))
-* Capacitor 8 support ([19f1518](https://github.com/ionic-team/capacitor-filesystem/commit/19f151832dd6b8b65d78bea2a1a49f350d86dd87))
-* **ci:** add Maven Central publishing workflow and Android publishing scripts ([#60](https://github.com/ionic-team/capacitor-filesystem/issues/60)) ([31b37c2](https://github.com/ionic-team/capacitor-filesystem/commit/31b37c2e33fc9469bc3e457776faa9e60c6394f3))
-* **ci:** add publish-pod job to invoke CocoaPods publish workflow ([#58](https://github.com/ionic-team/capacitor-filesystem/issues/58)) ([552acb6](https://github.com/ionic-team/capacitor-filesystem/commit/552acb67dc1bd253af83eee6445b5b25be91da06))
-* **ci:** add publish-pod job to invoke CocoaPods publish workflow ([#59](https://github.com/ionic-team/capacitor-filesystem/issues/59)) ([147764f](https://github.com/ionic-team/capacitor-filesystem/commit/147764fe98e0d5dc91c2a369fb1799d6a55b9869))
-* support Capacitor 9 ([72b0689](https://github.com/ionic-team/capacitor-filesystem/commit/72b0689a774eb3f7937466e48e7da7da5f4cb2ec))
-
-
-### Bug Fixes
-
-* **android:** AGP 9.0 no longer supporting `proguard-android.txt` ([#67](https://github.com/ionic-team/capacitor-filesystem/issues/67)) ([eb16000](https://github.com/ionic-team/capacitor-filesystem/commit/eb16000cb672f49e9609347c343d09a1ebf895d5))
-* **android:** bump ionfilesystem-android to 2.0.0 ([#104](https://github.com/ionic-team/capacitor-filesystem/issues/104)) ([c61cb97](https://github.com/ionic-team/capacitor-filesystem/commit/c61cb971dd200d3694e74eb3021aef76067e9b7b))
-* **android:** only apply kotlin-android plugin if not already applied ([#83](https://github.com/ionic-team/capacitor-filesystem/issues/83)) ([3de47a3](https://github.com/ionic-team/capacitor-filesystem/commit/3de47a3e606e48c2e849bab5287f6965992b8e42))
-* **android:** use 'propName = value' assignment syntax in build.gradle files ([5dcd9c3](https://github.com/ionic-team/capacitor-filesystem/commit/5dcd9c3d744ca302fe2c4c8115269c109e2f75bf))
-* Cap8 peerDependency for pnpm compatibility ([99e4fe8](https://github.com/ionic-team/capacitor-filesystem/commit/99e4fe857abc5c2d8547b500c2f9e958505f148a))
-* contain Directory-scoped paths to their target directory ([#91](https://github.com/ionic-team/capacitor-filesystem/issues/91)) ([40394b7](https://github.com/ionic-team/capacitor-filesystem/commit/40394b7ba1af45d2abcb048254743b917ede3f0f))
-* Finish iOS bridge + update definitions ([#2](https://github.com/ionic-team/capacitor-filesystem/issues/2)) ([84d2457](https://github.com/ionic-team/capacitor-filesystem/commit/84d245796b822c7b143a9c3cea7eede097bf1e2f))
-* **ios:** bump IONFilesystemLib to 1.1.1 ([#69](https://github.com/ionic-team/capacitor-filesystem/issues/69)) ([b1ab299](https://github.com/ionic-team/capacitor-filesystem/commit/b1ab299beb1154ec4e9c9d76e11b48cc5ad15dab))
-* **ios:** Do not add trailing slash to files ([#20](https://github.com/ionic-team/capacitor-filesystem/issues/20)) ([3547d82](https://github.com/ionic-team/capacitor-filesystem/commit/3547d8294644b3ba86ebfb034f0ac51d6aa70441))
-* **ios:** fix SPM package name not matching CLI CapApp-SPM generated name ([#16](https://github.com/ionic-team/capacitor-filesystem/issues/16)) ([18e93ad](https://github.com/ionic-team/capacitor-filesystem/commit/18e93adec3adef5e22cc50dd50192802272bce2b))
-* **ios:** raw file paths without a scheme couldn't be accessed ([#84](https://github.com/ionic-team/capacitor-filesystem/issues/84)) ([74495f5](https://github.com/ionic-team/capacitor-filesystem/commit/74495f5177e8f3f2aa477058708af69dea0c0a09))
-* **ios:** Simplify SPM usage for native library ([#44](https://github.com/ionic-team/capacitor-filesystem/issues/44)) ([e590c3f](https://github.com/ionic-team/capacitor-filesystem/commit/e590c3f4542438ffa1e757835439d2457e1a79fc))
-* **ios:** update native lib to latest version ([#93](https://github.com/ionic-team/capacitor-filesystem/issues/93)) ([cb9f6ff](https://github.com/ionic-team/capacitor-filesystem/commit/cb9f6ff16533d81abf23f0a575379fb5bfea9785))
-* **ios:** use from instead of exact for Capacitor dependency ([dfa7a7d](https://github.com/ionic-team/capacitor-filesystem/commit/dfa7a7dc141d182a6be8074b90544dcda62fe4e8))
-* **ios:** writeFile/stat in Directory.Temporary failing with OS-PLUG-FILE-0006 ([#94](https://github.com/ionic-team/capacitor-filesystem/issues/94)) ([71aaad1](https://github.com/ionic-team/capacitor-filesystem/commit/71aaad1e2b8353b2565e015a97c86b20fbb67c25)), closes [#90](https://github.com/ionic-team/capacitor-filesystem/issues/90)
-* use default is directory is empty string ([#9](https://github.com/ionic-team/capacitor-filesystem/issues/9)) ([98a4e33](https://github.com/ionic-team/capacitor-filesystem/commit/98a4e33ce0240d1dd398c59a207790d4b8b227e9))
 
 ## [8.1.5](https://github.com/ionic-team/capacitor-filesystem/compare/v8.1.4...v8.1.5) (2026-10-15)
 
