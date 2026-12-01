@@ -1,3 +1,5 @@
+# Changelog
+
 ## [9.0.0](https://github.com/ionic-team/capacitor-filesystem/compare/v8.1.6...v9.0.0) (2026-11-30)
 
 
