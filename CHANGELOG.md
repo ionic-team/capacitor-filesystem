@@ -1,3 +1,10 @@
+## [8.1.7](https://github.com/ionic-team/capacitor-filesystem/compare/v8.1.6...v8.1.7) (2026-12-21)
+
+
+### Bug Fixes
+
+* **docs:** using latest-8 tag ([5db73b0](https://github.com/ionic-team/capacitor-filesystem/commit/5db73b0e8b6cdf727b73bdabba6f4ff42eba242b))
+
 ## [8.1.6](https://github.com/ionic-team/capacitor-filesystem/compare/v8.1.5...v8.1.6) (2026-11-27)
 
 
